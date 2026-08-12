@@ -1,61 +1,113 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/25423296/163456776-7f95b81a-f1ed-45f7-b7ab-8fa810d529fa.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/25423296/163456779-a8556205-d0a5-45e2-ac17-42d089e3c3f8.png">
-  <img  align="right" alt="Shows an illustrated sun in light mode and a moon with stars in dark mode." src="https://user-images.githubusercontent.com/25423296/163456779-a8556205-d0a5-45e2-ac17-42d089e3c3f8.png" height=40 width=40>
- 
-</picture>
-<!--👋-->
-<h1 align="center">  Hello Everyone <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" height=30 width=30>
-    <br>I'm Pravin Maurya !!</h1>
-<h3 align="center">I'm an Undergraduate Computer Engineering Student from Mumbai University.</h3>
+<div align="center">
 
-<img src="https://cdn.dribbble.com/users/1201592/screenshots/9078494/media/422a760a51cef7de2fa3db9daf697853.gif" align="right" alt="CODING" width="450" height="450"
-src="">
+# <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Hand%20gestures/Hand%20with%20Fingers%20Splayed.png" width="38" height="38"> Hi there, I'm Pravin Maurya!
 
-<h3 align="left">About me:- <img src="https://i.pinimg.com/originals/e0/5e/61/e05e6141da33580ee2677ff7cbff7139.gif" height=50 width=50> </h3>
- 
-- 😁 I am **self-taught programmer** and **passionate learner** who always eager to `learn new skills` and **help others learn it too**.😅
- 
-- 🔗 You can also **connect with me** using [Linkedin](https://www.linkedin.com/in/pravin-maurya-3256031a4/)  🔗.
+<img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="420" alt="Coding animation">
 
-- 💻 I'm interested in **Machine Learning, Android application development,Web development(backend), etc** 💻.
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Objects/Desktop%20Computer.png" width="25" height="25"> Python Developer  •  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Smilies/Robot.png" width="25" height="25"> AI Apps  •  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Objects/Gear.png" width="25" height="25"> Automation Software
 
-- 🌱 I’m currently learning **Machine Learning(python) & React(javascript)** 🌱.
+<br>
 
-- 🔍 I’m open to collaborate on **various software based projects** 🔎.
+✨ ── ── ── ── ── ── ── ── ── ── ── ── ── ✨
 
-- 👨‍💻 Some of my projects are available at [pravincoder](https://github.com/pravincoder?tab=repositories). 
+</div>
 
-- 📫 How to reach me **pravincoder@gmail.com** 
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Smilies/Thinking%20Face.png" width="28" height="28"> About Me
 
+```python
+class Pravin:
+    def __init__(self):
+        self.role      = "Python Developer"
+        self.builds    = [
+            "AI Agents 🤖",
+            "Automation Pipelines ⚙️",
+            "Backend Systems 🔧"
+        ]
+        self.stack     = [
+            "LangChain",
+            "OpenAI API",
+            "Claude API",
+            "FastAPI"
+        ]
+        self.currently = "Leveling up in RAG & agentic workflows 🌱"
+        self.motto     = "If it's repetitive, automate it 🚀"
+```
 
-<h3 align="left">Connect with me:-&nbsp;&nbsp;<img src="https://cdn.dribbble.com/users/3205235/screenshots/8193768/media/709c78b58c72dd4260eb98efea7db997.gif" height=80 width=100></h3>
-<a href="https://pravincode.000webhostapp.com/" target="blank"><img align="center" src="https://github.com/pravincoder/pravin-website/blob/gh-pages/static/icon.jpg?raw=true" alt="pravin-maurya-3256031a4" height="55" width="60" /></a>&nbsp;
-<a href="https://www.linkedin.com/in/pravin-maurya-3256031a4/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="pravin-maurya-3256031a4" height="55" width="70" /></a>&nbsp;
-<a href="https://www.codechef.com/users/pravin999" target="blank"><img align="center" src="https://cdn.codechef.com/images/cc-logo.svg" alt="@pravincoder" height="100" width="120" /></a>&nbsp;
-<a href="https://www.hackerrank.com/pravincoder" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" height="65" width="80" /></a>
+* <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Travel%20and%20places/Airplane.png" width="22" height="22"> Python developer building **AI-powered applications** and **automation software**
+* <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Smilies/Robot.png" width="22" height="22"> Working with **LLMs & AI agents** using LangChain, OpenAI and Claude APIs
+* <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Objects/Gear.png" width="22" height="22"> Turning repetitive work into **automated software pipelines**
+* <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Hand%20gestures/Brain.png" width="22" height="22"> Currently exploring **RAG, agentic workflows & LLM tooling**
+* <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Hand%20gestures/Backhand%20Index%20Pointing%20Right.png" width="22" height="22"> Open to collaborating on **AI agent projects & automation tools**
+* <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Objects/E-Mail.png" width="22" height="22"> Reach me at **[pravincoder@gmail.com](mailto:pravincoder@gmail.com)**
 
+<div align="center">
 
-<h3 align="left">Profile view & Repo hits :-<img src="https://media3.giphy.com/media/lRXY41yFFi9RfNXyPN/giphy.gif?cid=6c09b952378cd8a2044580aa9dffe929cb5f705cf3ae2df4&rid=giphy.gif&ct=g" height=65 width=65></h3>
-<h3 align="left"> <img src="https://komarev.com/ghpvc/?username=pravincoder&label=Profile%20views&color=0e75b6&style=flat" alt="@Pravincoder" height='40' width='170' /> &nbsp;&nbsp;
- <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fpravincoder1212%2Fhit-counter" alt="@Pravincoder" height='40' width='170' /> </h3>
+✨ ── ── ── ── ── ── ── ── ── ── ── ── ── ✨
 
+</div>
 
-<h3 align="left">Languages and Tools,Familar with:-</h3>
-<p align="left"> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="80" height="80"> &nbsp;&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="80" height="80"/>&nbsp;&nbsp;
-  <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Tensorflow_logo.svg/1915px-Tensorflow_logo.svg.png" alt="Tensoflow" width="80" height="80">&nbsp;&nbsp;
-<a href="https://www.react.dev" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/1200px-React-icon.svg.png" alt="React" width="80" height="80"> &nbsp;&nbsp; 
-<a href="https://www.numpy.org" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/NumPy_logo_2020.svg/1280px-NumPy_logo_2020.svg.png" alt="Numpy" width="160" height="80"> &nbsp;&nbsp;
-<a href="https://www.pandas.org" target="_blank" rel="noreferrer"> <img src="https://numfocus.org/wp-content/uploads/2016/07/pandas-logo-300.png" alt="Pandas" width="80" height="80"> &nbsp;&nbsp;
- <a href="https://www.opencv.org" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/3/32/OpenCV_Logo_with_text_svg_version.svg" alt="Opencv" width="80" height="80"> &nbsp;&nbsp;
-  <a href="https://www.Matplotlib.org" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Created_with_Matplotlib-logo.svg/1024px-Created_with_Matplotlib-logo.svg.png" alt="Matplotlib" width="80" height="80"> &nbsp;&nbsp;
-   
-  </a> 
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Objects/Toolbox.png" width="28" height="28"> Languages & Tools
 
- <h3 align="left">Github Profile Stats</h3>
- 
-<img src="https://github-readme-stats.vercel.app/api?username=pravincoder&&show_icons=true&title_color=ffffff&icon_color=FF5F1F&text_color=daf7dc&bg_color=330D48"><img align="right" alt="coding" width="300" src=https://i.pinimg.com/564x/06/a9/cb/06a9cb4f6d06df87ba10dc11f448f300.jpg>
+<div align="center">
 
-  <p align="left">
-    <a href="https://github.com/pravincoder/github-readme-streak-stats">
-        <img title="Get streak stats for your profile 🔥  at git.io/streak-stats" alt="Pravin's streak" src="https://github-readme-streak-stats.herokuapp.com/?user=pravincoder&theme=black-ice&hide_border=false&stroke=0000&background=330D48"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI">
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logoColor=white" alt="LangChain">
+<img src="https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge&logoColor=white" alt="Claude API">
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow">
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV">
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React">
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+
+</div>
+
+<div align="center">
+
+✨ ── ── ── ── ── ── ── ── ── ── ── ── ── ✨
+
+</div>
+
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Objects/Chart%20Increasing.png" width="28" height="28"> What I Build
+
+| <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Smilies/Robot.png" width="22" height="22"> AI Applications | <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Objects/Gear.png" width="22" height="22"> Automation | <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Objects/Toolbox.png" width="22" height="22"> Backend Systems |
+| :---------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+|                                                                                AI Agents                                                                                |                                                                        Workflow Automation                                                                        |                                                                                  FastAPI                                                                                  |
+|                                                                              RAG Pipelines                                                                              |                                                                         Process Automation                                                                        |                                                                                   Python                                                                                  |
+|                                                                             LLM Applications                                                                            |                                                                          API Integrations                                                                         |                                                                                   Docker                                                                                  |
+|                                                                             AI-powered Tools                                                                            |                                                                       Intelligent Workflows                                                                       |                                                                             Cloud Deployments                                                                             |
+
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Objects/Pushpin.png" width="28" height="28"> Currently Working On
+
+```text
+🤖 AI Agents
+🧠 RAG & Semantic Search
+⚙️ Agentic Workflows
+🔗 LLM Integrations
+🚀 Production-ready AI Applications
+```
+
+<div align="center">
+
+✨ ── ── ── ── ── ── ── ── ── ── ── ── ── ✨
+
+</div>
+
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Objects/Chart%20Increasing.png" width="28" height="28"> GitHub
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=pravincoder&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile views">
+
+</div>
+
+<div align="center">
+
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Smilies/Robot.png" width="28" height="28"> <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Objects/Gear.png" width="28" height="28"> Automating today, building tomorrow <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Objects/Gear.png" width="28" height="28"> <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Smilies/Robot.png" width="28" height="28">
+
+*Thanks for stopping by — ⭐ star a repo, 🤝 let's collaborate, 📬 or just say hi!*
+
+</div>
