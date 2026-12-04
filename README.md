@@ -1,18 +1,18 @@
-&#x20;\<div align="center">
+<div align="center">
 
-# 👋 Hi there, I'm Pravin Maurya!
+# <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Hand%20gestures/Hand%20with%20Fingers%20Splayed.png" width="38" height="38"> Hi there, I'm Pravin Maurya!
 
-\<img src="[https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif](https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif)" width="420" alt="Coding animation">
+<img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="420" alt="Coding animation">
 
-### 🤖 AI/ML Engineer   •   🧠 Generative AI   •   ⚙️ Backend & AI Systems
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Objects/Desktop%20Computer.png" width="25" height="25"> Python Developer  •  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Smilies/Robot.png" width="25" height="25"> AI Apps  •  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Objects/Gear.png" width="25" height="25"> Automation Software
 
-\<br>
+<br>
 
 ✨ ── ── ── ── ── ── ── ── ── ── ── ── ── ✨
 
-\</div>
+</div>
 
-### 🧑‍💻 About Me
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Smilies/Thinking%20Face.png" width="28" height="28"> About Me
 
 AI Engineer from Mumbai, building things with Machine Learning, Generative AI, and a bit of curiosity.
 
